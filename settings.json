@@ -1,0 +1,26 @@
+{
+  "window_size": 264,
+  "sprite_max_width": 252,
+  "sprite_max_height": 248,
+  "click_movement_threshold": 8,
+  "click_max_seconds": 0.5,
+  "bond_initial": 20,
+  "bond_per_click": 4,
+  "mood_thresholds_seconds": {
+    "lonely": 1800,
+    "angry": 7200,
+    "crying": 21600
+  },
+  "ambient_intervals_seconds": {
+    "normal": [10, 22],
+    "lonely": [25, 45],
+    "angry": [18, 35],
+    "crying": [15, 30]
+  },
+  "animation_loops": {
+    "calm": 1,
+    "happy": 2,
+    "mood": 2
+  },
+  "cache_limit": 8
+}

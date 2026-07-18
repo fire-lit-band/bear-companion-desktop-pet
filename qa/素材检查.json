@@ -1,0 +1,752 @@
+{
+  "status": "passed",
+  "asset_total": 28,
+  "category_counts": {
+    "run": 2,
+    "base_idle": 1,
+    "calm": 6,
+    "happy": 8,
+    "lonely": 3,
+    "angry": 3,
+    "crying": 5
+  },
+  "initial_happy_total": 5,
+  "run_directions_distinct": true,
+  "all_animated": true,
+  "all_frames_transparent": true,
+  "all_frames_nonempty": true,
+  "chroma_key_absent": true,
+  "errors": [],
+  "assets": [
+    {
+      "id": "run_left",
+      "name": "抱元宝向左跑",
+      "category": "run",
+      "file": "assets/run_left.gif",
+      "size": [
+        192,
+        208
+      ],
+      "frames": 8,
+      "durations_ms": [
+        120,
+        220
+      ],
+      "loop": 0,
+      "transparent_every_frame": true,
+      "nonempty_every_frame": true,
+      "visible_bbox": [
+        4,
+        39,
+        188,
+        204
+      ],
+      "chroma_key_absent": true,
+      "sha256": "df61300f65edd826b227bbeba43bceb77ed47f3eaa6e795720cc1cb133f0c6c5"
+    },
+    {
+      "id": "run_right",
+      "name": "抱元宝向右跑",
+      "category": "run",
+      "file": "assets/run_right.gif",
+      "size": [
+        192,
+        208
+      ],
+      "frames": 8,
+      "durations_ms": [
+        120,
+        220
+      ],
+      "loop": 0,
+      "transparent_every_frame": true,
+      "nonempty_every_frame": true,
+      "visible_bbox": [
+        4,
+        39,
+        188,
+        204
+      ],
+      "chroma_key_absent": true,
+      "sha256": "e979507119dc792eda3d9c641eeb768d623b6914aaf9afea734a0c608cc3c2db"
+    },
+    {
+      "id": "idle_phone",
+      "name": "玩手机",
+      "category": "base_idle",
+      "file": "assets/idle_phone.gif",
+      "size": [
+        192,
+        208
+      ],
+      "frames": 6,
+      "durations_ms": [
+        110,
+        140,
+        280,
+        320
+      ],
+      "loop": 0,
+      "transparent_every_frame": true,
+      "nonempty_every_frame": true,
+      "visible_bbox": [
+        4,
+        57,
+        188,
+        204
+      ],
+      "chroma_key_absent": true,
+      "sha256": "a363a351839d6633ffcb258ed79f9f404a40be6fbdbd0e789c75bee240c1fe68"
+    },
+    {
+      "id": "calm_waiting",
+      "name": "乖巧盯着",
+      "category": "calm",
+      "file": "assets/calm_waiting.gif",
+      "size": [
+        192,
+        208
+      ],
+      "frames": 6,
+      "durations_ms": [
+        150,
+        260
+      ],
+      "loop": 0,
+      "transparent_every_frame": true,
+      "nonempty_every_frame": true,
+      "visible_bbox": [
+        4,
+        65,
+        188,
+        204
+      ],
+      "chroma_key_absent": true,
+      "sha256": "baac3c658b2076582af3ff479f649fa0e706c088b4b8c863fdeceb4ce280df2c"
+    },
+    {
+      "id": "calm_review",
+      "name": "侧眼观察",
+      "category": "calm",
+      "file": "assets/calm_review.gif",
+      "size": [
+        192,
+        208
+      ],
+      "frames": 6,
+      "durations_ms": [
+        150,
+        280
+      ],
+      "loop": 0,
+      "transparent_every_frame": true,
+      "nonempty_every_frame": true,
+      "visible_bbox": [
+        4,
+        52,
+        188,
+        204
+      ],
+      "chroma_key_absent": true,
+      "sha256": "b0d0d81940bb80c80e81373cca8afceeb5ba36d99671f10380dba4bb9d77a542"
+    },
+    {
+      "id": "calm_wave",
+      "name": "温和挥手",
+      "category": "calm",
+      "file": "assets/calm_wave.gif",
+      "size": [
+        192,
+        208
+      ],
+      "frames": 4,
+      "durations_ms": [
+        140,
+        280
+      ],
+      "loop": 0,
+      "transparent_every_frame": true,
+      "nonempty_every_frame": true,
+      "visible_bbox": [
+        4,
+        40,
+        188,
+        204
+      ],
+      "chroma_key_absent": true,
+      "sha256": "d9c58b24087a738129cd3247b3170d5f214caa277bff8dfb3847528810cd6d07"
+    },
+    {
+      "id": "calm_smile",
+      "name": "尴尬微笑",
+      "category": "calm",
+      "file": "assets/calm_smile.gif",
+      "size": [
+        512,
+        512
+      ],
+      "frames": 17,
+      "durations_ms": [
+        80,
+        90
+      ],
+      "loop": 0,
+      "transparent_every_frame": true,
+      "nonempty_every_frame": true,
+      "visible_bbox": [
+        28,
+        148,
+        471,
+        484
+      ],
+      "chroma_key_absent": true,
+      "sha256": "cee6ec0fd3865945d55460977cc6f7f835786259a37e84fa5dfb4bd374cf32f4"
+    },
+    {
+      "id": "calm_look",
+      "name": "左右张望",
+      "category": "calm",
+      "file": "assets/calm_look.gif",
+      "size": [
+        512,
+        512
+      ],
+      "frames": 12,
+      "durations_ms": [
+        80,
+        90
+      ],
+      "loop": 0,
+      "transparent_every_frame": true,
+      "nonempty_every_frame": true,
+      "visible_bbox": [
+        33,
+        174,
+        479,
+        483
+      ],
+      "chroma_key_absent": true,
+      "sha256": "f231a948c249afbe653b5d240e39cb037d48fbfd210d53ff6ffc5dad0f0ac373"
+    },
+    {
+      "id": "calm_watch",
+      "name": "安静盯着看",
+      "category": "calm",
+      "file": "assets/calm_watch.gif",
+      "size": [
+        512,
+        512
+      ],
+      "frames": 6,
+      "durations_ms": [
+        80,
+        90
+      ],
+      "loop": 0,
+      "transparent_every_frame": true,
+      "nonempty_every_frame": true,
+      "visible_bbox": [
+        39,
+        144,
+        508,
+        512
+      ],
+      "chroma_key_absent": true,
+      "sha256": "55d8e95f7c84d992ce4c964d75b013e1aee1036592943230086730cdc6d65cc8"
+    },
+    {
+      "id": "happy_cheer",
+      "name": "欢呼",
+      "category": "happy",
+      "file": "assets/happy_cheer.gif",
+      "size": [
+        512,
+        512
+      ],
+      "frames": 14,
+      "durations_ms": [
+        80,
+        90
+      ],
+      "loop": 0,
+      "transparent_every_frame": true,
+      "nonempty_every_frame": true,
+      "visible_bbox": [
+        29,
+        130,
+        462,
+        483
+      ],
+      "chroma_key_absent": true,
+      "sha256": "bb6051282001267b0c79454810cf3cbc7ed429e3dbe88b4761251d2a2ef230d0"
+    },
+    {
+      "id": "happy_laugh",
+      "name": "开心大笑",
+      "category": "happy",
+      "file": "assets/happy_laugh.gif",
+      "size": [
+        512,
+        512
+      ],
+      "frames": 10,
+      "durations_ms": [
+        80,
+        90
+      ],
+      "loop": 0,
+      "transparent_every_frame": true,
+      "nonempty_every_frame": true,
+      "visible_bbox": [
+        13,
+        67,
+        486,
+        512
+      ],
+      "chroma_key_absent": true,
+      "sha256": "9a60253db070ea423b5e1d8d9d545487fb3fafbd523143f1e08a7bd288c1e494"
+    },
+    {
+      "id": "happy_wave",
+      "name": "开心挥手",
+      "category": "happy",
+      "file": "assets/happy_wave.gif",
+      "size": [
+        512,
+        512
+      ],
+      "frames": 10,
+      "durations_ms": [
+        80,
+        90
+      ],
+      "loop": 0,
+      "transparent_every_frame": true,
+      "nonempty_every_frame": true,
+      "visible_bbox": [
+        0,
+        56,
+        512,
+        512
+      ],
+      "chroma_key_absent": true,
+      "sha256": "f22624c724e3cfe55e66ffdaafac1957d799fe28f6f5796d9be6ec061b9f88ce"
+    },
+    {
+      "id": "happy_wiggle",
+      "name": "开心扭动",
+      "category": "happy",
+      "file": "assets/happy_wiggle.gif",
+      "size": [
+        512,
+        512
+      ],
+      "frames": 11,
+      "durations_ms": [
+        80,
+        90
+      ],
+      "loop": 0,
+      "transparent_every_frame": true,
+      "nonempty_every_frame": true,
+      "visible_bbox": [
+        26,
+        98,
+        486,
+        405
+      ],
+      "chroma_key_absent": true,
+      "sha256": "e3dc4a0f86fd25fc3c16cff47c6e650deb74d653a99f2419ea5f21e973402487"
+    },
+    {
+      "id": "happy_heart_blow",
+      "name": "吹爱心",
+      "category": "happy",
+      "file": "assets/happy_heart_blow.gif",
+      "size": [
+        512,
+        512
+      ],
+      "frames": 12,
+      "durations_ms": [
+        80,
+        90
+      ],
+      "loop": 0,
+      "transparent_every_frame": true,
+      "nonempty_every_frame": true,
+      "visible_bbox": [
+        43,
+        26,
+        470,
+        493
+      ],
+      "chroma_key_absent": true,
+      "sha256": "9112cfb5102be1bfb843234d2fe1a40607f6e98cf09d26c2a22e26b148c9a8d4"
+    },
+    {
+      "id": "happy_heart_cheer",
+      "name": "爱心欢呼",
+      "category": "happy",
+      "file": "assets/happy_heart_cheer.gif",
+      "size": [
+        512,
+        512
+      ],
+      "frames": 10,
+      "durations_ms": [
+        80,
+        90
+      ],
+      "loop": 0,
+      "transparent_every_frame": true,
+      "nonempty_every_frame": true,
+      "visible_bbox": [
+        18,
+        18,
+        494,
+        494
+      ],
+      "chroma_key_absent": true,
+      "sha256": "43e96378a1ac7a585c79dcf8a88ffe12122a407b2295b1f6c99b3b7347e5f68b"
+    },
+    {
+      "id": "happy_flower",
+      "name": "送花",
+      "category": "happy",
+      "file": "assets/happy_flower.gif",
+      "size": [
+        512,
+        512
+      ],
+      "frames": 10,
+      "durations_ms": [
+        80,
+        90
+      ],
+      "loop": 0,
+      "transparent_every_frame": true,
+      "nonempty_every_frame": true,
+      "visible_bbox": [
+        26,
+        84,
+        486,
+        434
+      ],
+      "chroma_key_absent": true,
+      "sha256": "00f4057182dfa6beb0d9e98da38499ea3db55bfba4c1bdaf4d00c8158b396721"
+    },
+    {
+      "id": "happy_big_heart",
+      "name": "满屏爱心",
+      "category": "happy",
+      "file": "assets/happy_big_heart.gif",
+      "size": [
+        512,
+        512
+      ],
+      "frames": 14,
+      "durations_ms": [
+        80,
+        90
+      ],
+      "loop": 0,
+      "transparent_every_frame": true,
+      "nonempty_every_frame": true,
+      "visible_bbox": [
+        42,
+        4,
+        512,
+        512
+      ],
+      "chroma_key_absent": true,
+      "sha256": "b1f37df15579b832421cf479d2898c7d235dc1e539f9b4ece1cff53cdcbc3e7c"
+    },
+    {
+      "id": "lonely_pout",
+      "name": "委屈",
+      "category": "lonely",
+      "file": "assets/lonely_pout.gif",
+      "size": [
+        512,
+        512
+      ],
+      "frames": 6,
+      "durations_ms": [
+        80,
+        90
+      ],
+      "loop": 0,
+      "transparent_every_frame": true,
+      "nonempty_every_frame": true,
+      "visible_bbox": [
+        25,
+        79,
+        512,
+        512
+      ],
+      "chroma_key_absent": true,
+      "sha256": "9b8bca6eed011e34e66c09b644f6641f63c3cf45cd5950cb3003d48626ac9db9"
+    },
+    {
+      "id": "lonely_tear",
+      "name": "委屈哭泣",
+      "category": "lonely",
+      "file": "assets/lonely_tear.gif",
+      "size": [
+        512,
+        512
+      ],
+      "frames": 7,
+      "durations_ms": [
+        80,
+        90
+      ],
+      "loop": 0,
+      "transparent_every_frame": true,
+      "nonempty_every_frame": true,
+      "visible_bbox": [
+        27,
+        127,
+        447,
+        486
+      ],
+      "chroma_key_absent": true,
+      "sha256": "7d44773a62762ed9205d1ddf60c89b4c046de8bfeacbb543714cdaae1069384f"
+    },
+    {
+      "id": "lonely_sad",
+      "name": "悲伤特写",
+      "category": "lonely",
+      "file": "assets/lonely_sad.gif",
+      "size": [
+        512,
+        512
+      ],
+      "frames": 6,
+      "durations_ms": [
+        80,
+        90
+      ],
+      "loop": 0,
+      "transparent_every_frame": true,
+      "nonempty_every_frame": true,
+      "visible_bbox": [
+        19,
+        43,
+        488,
+        469
+      ],
+      "chroma_key_absent": true,
+      "sha256": "063367a98c836343570238f1a06c287814e5e3558a57a4559f88ef478af61513"
+    },
+    {
+      "id": "angry_teeth",
+      "name": "咬牙切齿",
+      "category": "angry",
+      "file": "assets/angry_teeth.gif",
+      "size": [
+        512,
+        512
+      ],
+      "frames": 16,
+      "durations_ms": [
+        80,
+        90
+      ],
+      "loop": 0,
+      "transparent_every_frame": true,
+      "nonempty_every_frame": true,
+      "visible_bbox": [
+        53,
+        171,
+        424,
+        459
+      ],
+      "chroma_key_absent": true,
+      "sha256": "4ac5348d7dbad7f9f35325ba9beeb6856462d52923b8ad74f092f308569c325e"
+    },
+    {
+      "id": "angry_question",
+      "name": "不满疑惑",
+      "category": "angry",
+      "file": "assets/angry_question.gif",
+      "size": [
+        512,
+        512
+      ],
+      "frames": 12,
+      "durations_ms": [
+        80,
+        90
+      ],
+      "loop": 0,
+      "transparent_every_frame": true,
+      "nonempty_every_frame": true,
+      "visible_bbox": [
+        48,
+        25,
+        463,
+        492
+      ],
+      "chroma_key_absent": true,
+      "sha256": "f33fb9c221562c84bb0110a998f4aadab3d5003d8c24309836690f6023c1e28f"
+    },
+    {
+      "id": "angry_shout",
+      "name": "生气大喊",
+      "category": "angry",
+      "file": "assets/angry_shout.gif",
+      "size": [
+        512,
+        512
+      ],
+      "frames": 6,
+      "durations_ms": [
+        80,
+        90
+      ],
+      "loop": 0,
+      "transparent_every_frame": true,
+      "nonempty_every_frame": true,
+      "visible_bbox": [
+        25,
+        81,
+        458,
+        438
+      ],
+      "chroma_key_absent": true,
+      "sha256": "8fac7282a27c89aae2423694dfd7c9db45fd9a67b7160ddc82e4454373024c55"
+    },
+    {
+      "id": "cry_quiet",
+      "name": "默默流泪",
+      "category": "crying",
+      "file": "assets/cry_quiet.gif",
+      "size": [
+        512,
+        512
+      ],
+      "frames": 6,
+      "durations_ms": [
+        80,
+        90
+      ],
+      "loop": 0,
+      "transparent_every_frame": true,
+      "nonempty_every_frame": true,
+      "visible_bbox": [
+        64,
+        116,
+        512,
+        512
+      ],
+      "chroma_key_absent": true,
+      "sha256": "c026a9dec166a2ef747c114dc5746bc4eee1db8ec864bf03eae904eaf20c146f"
+    },
+    {
+      "id": "cry_quiet_crown",
+      "name": "戴帽流泪",
+      "category": "crying",
+      "file": "assets/cry_quiet_crown.gif",
+      "size": [
+        512,
+        512
+      ],
+      "frames": 10,
+      "durations_ms": [
+        80,
+        90
+      ],
+      "loop": 0,
+      "transparent_every_frame": true,
+      "nonempty_every_frame": true,
+      "visible_bbox": [
+        18,
+        81,
+        485,
+        413
+      ],
+      "chroma_key_absent": true,
+      "sha256": "953cbec666e37f7455d91fda4f3e0f0b0f4f23e05f06e1fc409af01a6a79f5d3"
+    },
+    {
+      "id": "cry_loud",
+      "name": "嚎啕大哭",
+      "category": "crying",
+      "file": "assets/cry_loud.gif",
+      "size": [
+        512,
+        512
+      ],
+      "frames": 8,
+      "durations_ms": [
+        80,
+        90
+      ],
+      "loop": 0,
+      "transparent_every_frame": true,
+      "nonempty_every_frame": true,
+      "visible_bbox": [
+        28,
+        53,
+        454,
+        391
+      ],
+      "chroma_key_absent": true,
+      "sha256": "e99becce482c9d3968c7db670b67c5a1c7b9fe979caed773e8210ea9561d68bb"
+    },
+    {
+      "id": "cry_loud_2",
+      "name": "伤心大哭",
+      "category": "crying",
+      "file": "assets/cry_loud_2.gif",
+      "size": [
+        512,
+        512
+      ],
+      "frames": 8,
+      "durations_ms": [
+        80,
+        90
+      ],
+      "loop": 0,
+      "transparent_every_frame": true,
+      "nonempty_every_frame": true,
+      "visible_bbox": [
+        40,
+        18,
+        512,
+        512
+      ],
+      "chroma_key_absent": true,
+      "sha256": "cafc1d908147e0b3c53116741cca074288dc9c0c3d17a4da64107f32392c1f5d"
+    },
+    {
+      "id": "cry_river",
+      "name": "泪流成河",
+      "category": "crying",
+      "file": "assets/cry_river.gif",
+      "size": [
+        512,
+        512
+      ],
+      "frames": 13,
+      "durations_ms": [
+        80,
+        90
+      ],
+      "loop": 0,
+      "transparent_every_frame": true,
+      "nonempty_every_frame": true,
+      "visible_bbox": [
+        33,
+        102,
+        493,
+        453
+      ],
+      "chroma_key_absent": true,
+      "sha256": "db8a2d0464c367685094efa9dedef6ef90db4996f7023f0e5018357622bf5df2"
+    }
+  ]
+}
