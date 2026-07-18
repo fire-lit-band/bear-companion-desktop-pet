@@ -12,13 +12,15 @@
     "crying": 21600
   },
   "ambient_intervals_seconds": {
-    "normal": [10, 22],
+    "normal": [45, 90],
     "lonely": [25, 45],
     "angry": [18, 35],
     "crying": [15, 30]
   },
+  "ambient_morph_probability": 0.12,
   "animation_loops": {
     "calm": 1,
+    "ambient": 1,
     "happy": 2,
     "mood": 2
   },

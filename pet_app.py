@@ -26,6 +26,7 @@ from pet_core import (
     gesture_kind,
     increase_bond,
     mood_stage_for_elapsed,
+    normal_ambient_category,
     utc_now_iso,
 )
 
@@ -157,8 +158,14 @@ class AnimationLibrary:
         self._cache: OrderedDict[str, LoadedAnimation] = OrderedDict()
         self._validate_manifest()
 
+    def resize(self, *, window_size: int, max_width: int, max_height: int) -> None:
+        self.window_size = int(window_size)
+        self.max_width = int(max_width)
+        self.max_height = int(max_height)
+        self._cache.clear()
+
     def _validate_manifest(self) -> None:
-        required = {"run", "base_idle", "calm", "happy", "lonely", "angry", "crying"}
+        required = {"run", "base_idle", "ambient", "calm", "happy", "lonely", "angry", "crying"}
         missing_categories = sorted(required - set(self.categories))
         if missing_categories:
             raise ValueError(f"缺少动画分类：{', '.join(missing_categories)}")
@@ -175,6 +182,8 @@ class AnimationLibrary:
             raise FileNotFoundError(f"缺少桌宠素材：{missing_files}")
         if len(self.categories["run"]) < 2:
             raise ValueError("至少需要左右两个跑动动画")
+        if len(self.categories["base_idle"]) < 2:
+            raise ValueError("主待机动画至少需要两个，才能定时轮换")
         initial_happy = [
             item
             for item in self.categories["happy"]
@@ -287,6 +296,8 @@ class DesktopPet:
                 key: [2, 4] for key in ("normal", "lonely", "angry", "crying")
             }
         self.window_size = int(self.settings["window_size"])
+        self._base_window_size = self.window_size
+        self._display_scale = 1.0
         self.qa_window = bool(qa_window)
         threshold_values = self.settings["mood_thresholds_seconds"]
         self.thresholds = MoodThresholds(
@@ -313,7 +324,9 @@ class DesktopPet:
         self._last_mood_stage = self.current_mood_stage()
         self._mood_reaction_pending = self._last_mood_stage != MoodStage.NORMAL
         self._happy_bag = ShuffleBag(last=self.state.get("last_happy_id"))
+        self._base_idle_bag = ShuffleBag(last=self.state.get("last_base_idle_id"))
         self._idle_bag = ShuffleBag(last=self.state.get("last_idle_id"))
+        self._ambient_bag = ShuffleBag()
         self._mood_bags = {
             stage: ShuffleBag()
             for stage in (MoodStage.LONELY, MoodStage.ANGRY, MoodStage.CRYING)
@@ -494,7 +507,9 @@ class DesktopPet:
         show(0, 0)
 
     def _start_base_idle(self) -> None:
-        self._play("idle_phone", loops=None, mode="base")
+        animation_id = self._base_idle_bag.choose(self.library.ids("base_idle"))
+        self.state["last_base_idle_id"] = animation_id
+        self._play(animation_id, loops=None, mode="base")
 
     def _schedule_next_ambient(self, *, immediate: bool = False) -> None:
         stage = self.current_mood_stage()
@@ -526,10 +541,17 @@ class DesktopPet:
     def _play_ambient(self, stage: MoodStage) -> None:
         self._next_ambient_at = float("inf")
         if stage == MoodStage.NORMAL:
-            animation_id = self._idle_bag.choose(self.library.ids("calm"))
-            self.state["last_idle_id"] = animation_id
-            loops = int(self.settings["animation_loops"]["calm"])
-            mode = "calm"
+            category = normal_ambient_category(
+                self.random.random(),
+                float(self.settings["ambient_morph_probability"]),
+            )
+            if category == "ambient":
+                animation_id = self._ambient_bag.choose(self.library.ids(category))
+                loops = int(self.settings["animation_loops"]["ambient"])
+                mode = "ambient"
+            else:
+                self._return_to_idle()
+                return
         else:
             category = stage.value
             animation_id = self._mood_bags[stage].choose(self.library.ids(category))
@@ -723,6 +745,11 @@ class DesktopPet:
         preview.add_command(label="生气", command=lambda: self._preview_mood(MoodStage.ANGRY))
         preview.add_command(label="哭泣", command=lambda: self._preview_mood(MoodStage.CRYING))
         menu.add_cascade(label="预览心情", menu=preview)
+        size_menu = tk.Menu(menu, tearoff=False, font=("Microsoft YaHei UI", 10))
+        size_menu.add_command(label="小（75%）", command=lambda: self.set_pet_scale(0.75))
+        size_menu.add_command(label="默认（100%）", command=lambda: self.set_pet_scale(1.0))
+        size_menu.add_command(label="大（125%）", command=lambda: self.set_pet_scale(1.25))
+        menu.add_cascade(label="桌宠大小", menu=size_menu)
         menu.add_command(label="回到屏幕右下角", command=self.move_home)
         menu.add_separator()
         menu.add_command(label="退出桌宠", command=self.exit)
@@ -730,6 +757,28 @@ class DesktopPet:
             menu.tk_popup(event.x_root, event.y_root)
         finally:
             menu.grab_release()
+
+    def set_pet_scale(self, scale: float) -> None:
+        scale = max(0.75, min(1.25, float(scale)))
+        if abs(scale - self._display_scale) < 0.001:
+            return
+        old_size = self.window_size
+        self._display_scale = scale
+        self.window_size = max(1, int(round(self._base_window_size * scale)))
+        self.library.resize(
+            window_size=self.window_size,
+            max_width=max(1, int(round(int(self.settings["sprite_max_width"]) * scale))),
+            max_height=max(1, int(round(int(self.settings["sprite_max_height"]) * scale))),
+        )
+        self.canvas.configure(width=self.window_size, height=self.window_size)
+        self.canvas.coords(self.image_item, self.window_size // 2, self.window_size // 2)
+        self.root.geometry(f"{self.window_size}x{self.window_size}")
+        self._move_to(
+            self.window_x + old_size - self.window_size,
+            self.window_y + old_size - self.window_size,
+        )
+        self._start_base_idle()
+        self._schedule_next_ambient()
 
     def _preview_mood(self, stage: MoodStage) -> None:
         if stage == MoodStage.NORMAL:

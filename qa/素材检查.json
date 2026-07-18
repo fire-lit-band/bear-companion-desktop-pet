@@ -1,13 +1,14 @@
 {
   "status": "passed",
-  "asset_total": 28,
+  "asset_total": 31,
   "category_counts": {
     "run": 2,
-    "base_idle": 1,
+    "base_idle": 2,
+    "ambient": 1,
     "calm": 6,
     "happy": 8,
+    "angry": 4,
     "lonely": 3,
-    "angry": 3,
     "crying": 5
   },
   "initial_happy_total": 5,
@@ -97,6 +98,56 @@
       ],
       "chroma_key_absent": true,
       "sha256": "a363a351839d6633ffcb258ed79f9f404a40be6fbdbd0e789c75bee240c1fe68"
+    },
+    {
+      "id": "idle_lie",
+      "name": "趴着休息",
+      "category": "base_idle",
+      "file": "assets/idle_lie.gif",
+      "size": [
+        512,
+        512
+      ],
+      "frames": 7,
+      "durations_ms": [
+        180
+      ],
+      "loop": 0,
+      "transparent_every_frame": true,
+      "nonempty_every_frame": true,
+      "visible_bbox": [
+        16,
+        213,
+        496,
+        500
+      ],
+      "chroma_key_absent": true,
+      "sha256": "aab20104fe228d88b0ae22c0686aced1dc963900e9fdaaab26bb29e99674691c"
+    },
+    {
+      "id": "ambient_morph",
+      "name": "偶尔变身",
+      "category": "ambient",
+      "file": "assets/ambient_morph.gif",
+      "size": [
+        512,
+        512
+      ],
+      "frames": 6,
+      "durations_ms": [
+        200
+      ],
+      "loop": 0,
+      "transparent_every_frame": true,
+      "nonempty_every_frame": true,
+      "visible_bbox": [
+        39,
+        20,
+        472,
+        500
+      ],
+      "chroma_key_absent": true,
+      "sha256": "2878289e075bbcf3229ebc7b147507140da1958e2a989526508a446bb46ae8e0"
     },
     {
       "id": "calm_waiting",
@@ -307,9 +358,9 @@
       "sha256": "9a60253db070ea423b5e1d8d9d545487fb3fafbd523143f1e08a7bd288c1e494"
     },
     {
-      "id": "happy_wave",
-      "name": "开心挥手",
-      "category": "happy",
+      "id": "angry_slap",
+      "name": "生气扇巴掌",
+      "category": "angry",
       "file": "assets/happy_wave.gif",
       "size": [
         512,
@@ -463,6 +514,31 @@
       "sha256": "b1f37df15579b832421cf479d2898c7d235dc1e539f9b4ece1cff53cdcbc3e7c"
     },
     {
+      "id": "happy_generated",
+      "name": "小获全胜",
+      "category": "happy",
+      "file": "assets/happy_generated.gif",
+      "size": [
+        512,
+        512
+      ],
+      "frames": 5,
+      "durations_ms": [
+        180
+      ],
+      "loop": 0,
+      "transparent_every_frame": true,
+      "nonempty_every_frame": true,
+      "visible_bbox": [
+        79,
+        169,
+        433,
+        500
+      ],
+      "chroma_key_absent": true,
+      "sha256": "fb3d771f15e3333fb517d7fd1961a40f380f534ad91a5c710e060d8140ce163d"
+    },
+    {
       "id": "lonely_pout",
       "name": "委屈",
       "category": "lonely",
@@ -523,22 +599,21 @@
         512,
         512
       ],
-      "frames": 6,
+      "frames": 10,
       "durations_ms": [
-        80,
-        90
+        100
       ],
       "loop": 0,
       "transparent_every_frame": true,
       "nonempty_every_frame": true,
       "visible_bbox": [
-        19,
-        43,
-        488,
-        469
+        16,
+        129,
+        496,
+        500
       ],
       "chroma_key_absent": true,
-      "sha256": "063367a98c836343570238f1a06c287814e5e3558a57a4559f88ef478af61513"
+      "sha256": "e1288a1414c7fe000ecba9c9327ab1c1433deeccf851d3fedf8ef8d595b97b43"
     },
     {
       "id": "angry_teeth",
@@ -593,30 +668,29 @@
       "sha256": "f33fb9c221562c84bb0110a998f4aadab3d5003d8c24309836690f6023c1e28f"
     },
     {
-      "id": "angry_shout",
-      "name": "生气大喊",
+      "id": "angry_scream_generated",
+      "name": "炸毛尖叫",
       "category": "angry",
-      "file": "assets/angry_shout.gif",
+      "file": "assets/angry_scream_generated.gif",
       "size": [
         512,
         512
       ],
-      "frames": 6,
+      "frames": 4,
       "durations_ms": [
-        80,
-        90
+        180
       ],
       "loop": 0,
       "transparent_every_frame": true,
       "nonempty_every_frame": true,
       "visible_bbox": [
-        25,
-        81,
-        458,
-        438
+        16,
+        62,
+        496,
+        500
       ],
       "chroma_key_absent": true,
-      "sha256": "8fac7282a27c89aae2423694dfd7c9db45fd9a67b7160ddc82e4454373024c55"
+      "sha256": "3520870a262c409a3856283c0eb7b52be8a8641f0f340cb51e7acebea6371c55"
     },
     {
       "id": "cry_quiet",
@@ -731,22 +805,21 @@
         512,
         512
       ],
-      "frames": 13,
+      "frames": 23,
       "durations_ms": [
-        80,
-        90
+        200
       ],
       "loop": 0,
       "transparent_every_frame": true,
       "nonempty_every_frame": true,
       "visible_bbox": [
-        33,
-        102,
-        493,
-        453
+        16,
+        158,
+        496,
+        500
       ],
       "chroma_key_absent": true,
-      "sha256": "db8a2d0464c367685094efa9dedef6ef90db4996f7023f0e5018357622bf5df2"
+      "sha256": "9cce835c28a85660a79af1553f21d559a3ff0408fcffeaa101c94179d98bb88e"
     }
   ]
 }

@@ -105,6 +105,14 @@ def gesture_kind(
     return "hold"
 
 
+def normal_ambient_category(random_value: float, morph_probability: float) -> str:
+    """Choose the normal-stage transient category from a deterministic roll."""
+    probability = float(morph_probability)
+    if not 0.0 <= probability <= 1.0:
+        raise ValueError("morph_probability must be between 0 and 1")
+    return "ambient" if float(random_value) < probability else "calm"
+
+
 class ShuffleBag:
     """Random selection without adjacent repeats, including bag boundaries."""
 
@@ -156,6 +164,7 @@ def default_state(*, now_iso: str | None = None, initial_bond: int = 20) -> dict
         "bond": max(0, min(100, int(initial_bond))),
         "last_interaction_utc": now_iso or utc_now_iso(),
         "last_happy_id": None,
+        "last_base_idle_id": None,
         "last_idle_id": None,
         "window_x": None,
         "window_y": None,
@@ -175,7 +184,7 @@ class StateStore:
         state["schema_version"] = SCHEMA_VERSION
         state["bond"] = max(0, min(100, int(state.get("bond", self.initial_bond))))
         parse_utc(str(state["last_interaction_utc"]))
-        for key in ("last_happy_id", "last_idle_id"):
+        for key in ("last_happy_id", "last_base_idle_id", "last_idle_id"):
             value = state.get(key)
             state[key] = None if value is None else str(value)
         for key in ("window_x", "window_y"):

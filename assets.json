@@ -3,6 +3,8 @@
     {"id": "run_left", "file": "assets/run_left.gif", "category": "run", "name": "抱元宝向左跑"},
     {"id": "run_right", "file": "assets/run_right.gif", "category": "run", "name": "抱元宝向右跑"},
     {"id": "idle_phone", "file": "assets/idle_phone.gif", "category": "base_idle", "name": "玩手机"},
+    {"id": "idle_lie", "file": "assets/idle_lie.gif", "category": "base_idle", "name": "趴着休息"},
+    {"id": "ambient_morph", "file": "assets/ambient_morph.gif", "category": "ambient", "name": "偶尔变身"},
 
     {"id": "calm_waiting", "file": "assets/calm_waiting.gif", "category": "calm", "name": "乖巧盯着"},
     {"id": "calm_review", "file": "assets/calm_review.gif", "category": "calm", "name": "侧眼观察"},
@@ -13,12 +15,13 @@
 
     {"id": "happy_cheer", "file": "assets/happy_cheer.gif", "category": "happy", "name": "欢呼", "min_bond": 0},
     {"id": "happy_laugh", "file": "assets/happy_laugh.gif", "category": "happy", "name": "开心大笑", "min_bond": 0},
-    {"id": "happy_wave", "file": "assets/happy_wave.gif", "category": "happy", "name": "开心挥手", "min_bond": 0},
+    {"id": "angry_slap", "file": "assets/happy_wave.gif", "category": "angry", "name": "生气扇巴掌"},
     {"id": "happy_wiggle", "file": "assets/happy_wiggle.gif", "category": "happy", "name": "开心扭动", "min_bond": 0},
     {"id": "happy_heart_blow", "file": "assets/happy_heart_blow.gif", "category": "happy", "name": "吹爱心", "min_bond": 0},
     {"id": "happy_heart_cheer", "file": "assets/happy_heart_cheer.gif", "category": "happy", "name": "爱心欢呼", "min_bond": 35},
     {"id": "happy_flower", "file": "assets/happy_flower.gif", "category": "happy", "name": "送花", "min_bond": 35},
     {"id": "happy_big_heart", "file": "assets/happy_big_heart.gif", "category": "happy", "name": "满屏爱心", "min_bond": 70},
+    {"id": "happy_generated", "file": "assets/happy_generated.gif", "category": "happy", "name": "小获全胜", "min_bond": 0},
 
     {"id": "lonely_pout", "file": "assets/lonely_pout.gif", "category": "lonely", "name": "委屈"},
     {"id": "lonely_tear", "file": "assets/lonely_tear.gif", "category": "lonely", "name": "委屈哭泣"},
@@ -26,7 +29,7 @@
 
     {"id": "angry_teeth", "file": "assets/angry_teeth.gif", "category": "angry", "name": "咬牙切齿"},
     {"id": "angry_question", "file": "assets/angry_question.gif", "category": "angry", "name": "不满疑惑"},
-    {"id": "angry_shout", "file": "assets/angry_shout.gif", "category": "angry", "name": "生气大喊"},
+    {"id": "angry_scream_generated", "file": "assets/angry_scream_generated.gif", "category": "angry", "name": "炸毛尖叫"},
 
     {"id": "cry_quiet", "file": "assets/cry_quiet.gif", "category": "crying", "name": "默默流泪"},
     {"id": "cry_quiet_crown", "file": "assets/cry_quiet_crown.gif", "category": "crying", "name": "戴帽流泪"},

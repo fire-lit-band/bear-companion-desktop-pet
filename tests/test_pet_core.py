@@ -16,6 +16,7 @@ from pet_core import (
     gesture_kind,
     increase_bond,
     mood_stage_for_elapsed,
+    normal_ambient_category,
 )
 
 
@@ -53,6 +54,14 @@ class InteractionTests(unittest.TestCase):
         self.assertEqual(gesture_kind(8, 0, 0.2, movement_threshold=8), "drag")
         self.assertEqual(gesture_kind(0, 0, 0.6, movement_threshold=8), "hold")
 
+    def test_morph_is_an_occasional_normal_ambient(self) -> None:
+        self.assertEqual(normal_ambient_category(0.01, 0.12), "ambient")
+        self.assertEqual(normal_ambient_category(0.12, 0.12), "calm")
+
+    def test_morph_probability_is_validated(self) -> None:
+        with self.assertRaises(ValueError):
+            normal_ambient_category(0.5, 1.01)
+
 
 class ShuffleBagTests(unittest.TestCase):
     def test_never_repeats_adjacent_values(self) -> None:
@@ -77,12 +86,14 @@ class StateStoreTests(unittest.TestCase):
             state = store.load()
             state["bond"] = 64
             state["last_happy_id"] = "happy_wave"
+            state["last_base_idle_id"] = "idle_lie"
             state["window_x"] = -220
             state["window_y"] = 400
             store.save(state)
             loaded = store.load()
             self.assertEqual(loaded["bond"], 64)
             self.assertEqual(loaded["last_happy_id"], "happy_wave")
+            self.assertEqual(loaded["last_base_idle_id"], "idle_lie")
             self.assertEqual(loaded["window_x"], -220)
 
     def test_corrupt_state_is_backed_up(self) -> None:
