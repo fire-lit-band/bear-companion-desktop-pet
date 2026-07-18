@@ -32,7 +32,6 @@
     {"id": "angry_scream_generated", "file": "assets/angry_scream_generated.gif", "category": "angry", "name": "炸毛尖叫"},
 
     {"id": "cry_quiet", "file": "assets/cry_quiet.gif", "category": "crying", "name": "默默流泪"},
-    {"id": "cry_quiet_crown", "file": "assets/cry_quiet_crown.gif", "category": "crying", "name": "戴帽流泪"},
     {"id": "cry_loud", "file": "assets/cry_loud.gif", "category": "crying", "name": "嚎啕大哭"},
     {"id": "cry_loud_2", "file": "assets/cry_loud_2.gif", "category": "crying", "name": "伤心大哭"},
     {"id": "cry_river", "file": "assets/cry_river.gif", "category": "crying", "name": "泪流成河"}

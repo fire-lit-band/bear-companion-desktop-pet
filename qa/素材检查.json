@@ -1,6 +1,6 @@
 {
   "status": "passed",
-  "asset_total": 31,
+  "asset_total": 30,
   "category_counts": {
     "run": 2,
     "base_idle": 2,
@@ -9,7 +9,7 @@
     "happy": 8,
     "angry": 4,
     "lonely": 3,
-    "crying": 5
+    "crying": 4
   },
   "initial_happy_total": 5,
   "run_directions_distinct": true,
@@ -717,32 +717,6 @@
       ],
       "chroma_key_absent": true,
       "sha256": "c026a9dec166a2ef747c114dc5746bc4eee1db8ec864bf03eae904eaf20c146f"
-    },
-    {
-      "id": "cry_quiet_crown",
-      "name": "戴帽流泪",
-      "category": "crying",
-      "file": "assets/cry_quiet_crown.gif",
-      "size": [
-        512,
-        512
-      ],
-      "frames": 10,
-      "durations_ms": [
-        80,
-        90
-      ],
-      "loop": 0,
-      "transparent_every_frame": true,
-      "nonempty_every_frame": true,
-      "visible_bbox": [
-        18,
-        81,
-        485,
-        413
-      ],
-      "chroma_key_absent": true,
-      "sha256": "953cbec666e37f7455d91fda4f3e0f0b0f4f23e05f06e1fc409af01a6a79f5d3"
     },
     {
       "id": "cry_loud",
